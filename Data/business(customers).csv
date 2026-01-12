@@ -1,0 +1,11 @@
+CustomerID,Name,Email,SignupDate,Country,Segment
+1,John Smith,john.smith@example.com,1/15/2022,USA,Consumer
+2,Jane Doe,jane.doe@example.com,3/22/2022,Canada,Consumer
+3,Robert Johnson,robert.johnson@example.com,11/5/2021,UK,Business
+4,Linda Brown,linda.brown@example.com,6/18/2022,USA,Consumer
+5,Michael Davis,michael.davis@example.com,9/12/2021,Germany,Business
+6,Susan Wilson,susan.wilson@example.com,2/28/2022,France,Consumer
+7,David Lee,david.lee@example.com,12/30/2021,USA,Business
+8,Patricia Taylor,patricia.taylor@example.com,4/10/2022,Canada,Consumer
+9,James Anderson,james.anderson@example.com,5/25/2022,UK,Consumer
+10,Mary Thomas,mary.thomas@example.com,10/17/2021,USA,Business

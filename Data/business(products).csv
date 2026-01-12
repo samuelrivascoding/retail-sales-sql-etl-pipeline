@@ -1,0 +1,11 @@
+ProductID,ProductName,Category,Price
+101,Widget A,Gadgets,12.5
+102,Widget B,Gadgets,15
+103,Gizmo X,Electronics,25.75
+104,Gizmo Y,Electronics,30
+105,Tool Alpha,Tools,18.2
+106,Tool Beta,Tools,22.5
+107,Accessory 1,Accessories,5.75
+108,Accessory 2,Accessories,6.25
+109,Device Pro,Electronics,45
+110,Device Lite,Electronics,35.5
